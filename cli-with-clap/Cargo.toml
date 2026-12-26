@@ -1,0 +1,14 @@
+[package]
+name = "cli-with-clap"
+version = "0.1.0"
+edition = "2024"
+default-run = "wordfreq"
+
+# 実行ファイルの名前を wordfreq にする
+[[bin]]
+name = "wordfreq"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
