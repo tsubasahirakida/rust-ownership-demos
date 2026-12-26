@@ -1,0 +1,33 @@
+[package]
+name = "async-and-tokio"
+version = "0.1.0"
+edition = "2024"
+default-run = "async-and-tokio"
+
+# コンパイルエラーの例。tokio が要るので cargo でコンパイルする。
+# feature を指定しない通常の build / test では対象にならない。
+[features]
+compile-fail = []
+
+[[bin]]
+name = "send_rc"
+path = "compile_fail/send_rc.rs"
+required-features = ["compile-fail"]
+
+[[bin]]
+name = "send_guard"
+path = "compile_fail/send_guard.rs"
+required-features = ["compile-fail"]
+
+[[bin]]
+name = "send_drop"
+path = "compile_fail/send_drop.rs"
+required-features = ["compile-fail"]
+
+[[bin]]
+name = "spawn_borrow"
+path = "compile_fail/spawn_borrow.rs"
+required-features = ["compile-fail"]
+
+[dependencies]
+tokio = { version = "1.55.0", features = ["macros", "rt-multi-thread", "time", "sync"] }
