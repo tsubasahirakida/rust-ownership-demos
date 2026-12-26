@@ -1,0 +1,9 @@
+[package]
+name = "error-handling"
+version = "0.1.0"
+edition = "2024"
+default-run = "manual"
+
+[dependencies]
+anyhow = "1.0.105"
+thiserror = "2.0.24"
