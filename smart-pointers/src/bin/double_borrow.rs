@@ -10,6 +10,25 @@ fn main() {
         println!("{first:?} {second:?}");
     }
 
+    if std::env::args().nth(1).as_deref() == Some("read-write") {
+        let reader = numbers.borrow();
+        let writer = numbers.borrow_mut(); // 読むガードがある
+        println!("{reader:?} {writer:?}");
+    }
+
+    if std::env::args().nth(1).as_deref() == Some("write-read") {
+        let writer = numbers.borrow_mut();
+        let reader = numbers.borrow(); // 書き換えるガードがある
+        println!("{writer:?} {reader:?}");
+    }
+
+    // borrow どうしは、何度でも借りられる
+    {
+        let first = numbers.borrow();
+        let second = numbers.borrow();
+        println!("読むだけなら2つ: {first:?} {second:?}");
+    }
+
     // try_borrow_mut は、panic の代わりに Result を返す
     {
         let _first = numbers.borrow_mut();
