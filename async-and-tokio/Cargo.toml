@@ -29,5 +29,10 @@ name = "spawn_borrow"
 path = "compile_fail/spawn_borrow.rs"
 required-features = ["compile-fail"]
 
+[[bin]]
+name = "drop_rc_used"
+path = "compile_fail/drop_rc_used.rs"
+required-features = ["compile-fail"]
+
 [dependencies]
 tokio = { version = "1.55.0", features = ["macros", "rt-multi-thread", "time", "sync"] }
