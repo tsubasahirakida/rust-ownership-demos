@@ -1,0 +1,10 @@
+[package]
+name = "undefined-behavior-unsafe-ffi"
+version = "0.1.0"
+edition = "2024"
+default-run = "undefined-behavior-unsafe-ffi"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.16.0"
