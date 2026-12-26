@@ -26,6 +26,11 @@ path = "compile_fail/body_not_last.rs"
 required-features = ["compile-fail"]
 
 [[bin]]
+name = "rc_across_await"
+path = "compile_fail/rc_across_await.rs"
+required-features = ["compile-fail"]
+
+[[bin]]
 name = "format_sql"
 path = "compile_fail/format_sql.rs"
 required-features = ["compile-fail"]
