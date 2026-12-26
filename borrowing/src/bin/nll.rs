@@ -16,7 +16,7 @@ fn main() {
     let count = &scores;
     println!("件数: {}", count.len());
 
-    // 引数の中で読むのは、可変で借りる前に終わる
+    // 引数の中で読むのは、push が書き換えを始める前に終わる
     scores.push(scores.len() as i32);
     println!("{scores:?}");
 }
