@@ -1,0 +1,8 @@
+[package]
+name = "ownership-and-move"
+version = "0.1.0"
+edition = "2024"
+# src/bin/ にもプログラムがあるので、--bin を付けない `cargo run` で動かすものを指定する
+default-run = "ownership-and-move"
+
+[dependencies]
