@@ -26,9 +26,9 @@ fn main() {
 
     // if も式。三項演算子の代わりに使える
     let label = if total >= 5000 {
-        "送料無料"
+        "5000円以上"
     } else {
-        "送料あり"
+        "5000円未満"
     };
     println!("{label}");
 

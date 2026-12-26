@@ -3,16 +3,15 @@ const MAX_SCORE: u32 = 100;
 
 fn main() {
     // let は変更できない束縛。変えるものには mut を付ける
-    let name = "rust";
     let mut count = 0;
     count += 1;
-    println!("{name} {count}");
+    println!("{count}");
 
     // シャドーイング：同じ名前で新しい変数を作る。型が変わってもよい
     let input = "  42  ";
     let input = input.trim();
     let input: u32 = input.parse().expect("数値の文字列");
-    println!("{input} / {MAX_SCORE}");
+    println!("{input}");
 
     // ブロックの中のシャドーイングは、ブロックを抜けると終わる
     let x = 5;
@@ -41,4 +40,6 @@ fn main() {
     let scores: [u32; 3] = [72, 85, 90];
     let zeros = [0u8; 4];
     println!("{} {} {:?}", scores[0], scores.len(), zeros);
+
+    println!("満点は{MAX_SCORE}点");
 }
