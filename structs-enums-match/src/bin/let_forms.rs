@@ -1,4 +1,4 @@
-#[allow(dead_code)] // この例では Cancelled の理由を読まない
+#[allow(dead_code)] // この例では Cancelled を使わない
 enum OrderStatus {
     Received,
     Shipped { tracking_no: String },
@@ -46,7 +46,9 @@ fn main() {
         OrderStatus::Shipped {
             tracking_no: "AB123".to_string(),
         },
-        OrderStatus::Cancelled("在庫切れ".to_string()),
+        OrderStatus::Shipped {
+            tracking_no: String::new(),
+        },
     ];
     for status in &statuses {
         println!(

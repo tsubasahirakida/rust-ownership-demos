@@ -1,4 +1,4 @@
-#[allow(dead_code)]
+#[allow(dead_code)] // 使っていない部分への警告を止める
 enum OrderStatus {
     Received,
     Shipped { tracking_no: String },
