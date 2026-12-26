@@ -17,7 +17,7 @@ impl OrderStatus {
     }
 }
 
-// データは struct に書く
+// データは struct に書く。OrderStatus はあとで定義する enum
 #[derive(Debug)]
 struct Order {
     id: u32,

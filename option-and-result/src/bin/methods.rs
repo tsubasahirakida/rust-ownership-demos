@@ -45,7 +45,6 @@ fn main() {
     let ok = non_zero(8); // Ok(8)
     let err = non_zero(0); // Err("0です")
 
-    // map_err：Err の中身だけを変換する
     println!("{:?}", non_zero(0).map_err(|e| format!("読み込み: {e}")));
     // ok：Result を Option にする。エラーの中身は捨てる
     println!("{:?} {:?}", ok.ok(), err.ok());
