@@ -1,4 +1,4 @@
-// cargo build の前に実行される。C のファイルをコンパイルしてリンクする
+// cargo build が本体をコンパイルする前に実行する。C のファイルをコンパイルしてリンクする
 fn main() {
     println!("cargo::rerun-if-changed=c/textstats.c");
     println!("cargo::rerun-if-changed=c/textstats.h");
