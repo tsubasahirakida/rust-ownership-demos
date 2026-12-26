@@ -12,7 +12,7 @@ fn main() {
     }
     println!("{shown}");
 
-    // longest の戻り値は、短い方の寿命に合わせて使う
+    // longest の戻り値は、短い方が生きている範囲で使う
     let first = String::from("borrow checker");
     let result;
     {

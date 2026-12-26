@@ -5,7 +5,7 @@ struct Shelf {
 }
 
 impl Shelf {
-    // 規則3: &self の寿命が戻り値に割り当てられる
+    // 規則3: &self のライフタイムが戻り値に割り当てられる
     fn name(&self) -> &str {
         &self.name
     }
@@ -16,7 +16,7 @@ impl Shelf {
     }
 }
 
-// 規則2: 参照の引数が1つなら、戻り値はその寿命
+// 規則2: 参照の引数が1つなら、戻り値も同じライフタイム
 fn first_word(text: &str) -> &str {
     text.split_whitespace().next().unwrap_or("")
 }

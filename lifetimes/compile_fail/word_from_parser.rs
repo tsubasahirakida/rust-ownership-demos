@@ -3,7 +3,7 @@ struct Parser<'a> {
 }
 
 impl<'a> Parser<'a> {
-    // 'a を書かないと、省略規則で self の寿命になる
+    // 'a を書かないと、省略規則で self のライフタイムになる
     fn first_word(&self) -> &str {
         self.input.split_whitespace().next().unwrap_or("")
     }
