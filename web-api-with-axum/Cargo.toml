@@ -1,0 +1,31 @@
+[package]
+name = "web-api-with-axum"
+version = "0.1.0"
+edition = "2024"
+default-run = "web-api-with-axum"
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+serde = { version = "1.0.230", features = ["derive"] }
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "sqlite"] }
+thiserror = "2.0.24"
+tokio = { version = "1.55.0", features = ["macros", "rt-multi-thread", "net"] }
+
+[dev-dependencies]
+serde_json = "1.0.157"
+tower = { version = "0.5.3", features = ["util"] }
+
+# compile_fail/ の例は、feature を付けたときだけビルドする（エラーを出すための指定）
+[features]
+compile-fail = []
+
+[[bin]]
+name = "body_not_last"
+path = "compile_fail/body_not_last.rs"
+required-features = ["compile-fail"]
+
+[[bin]]
+name = "format_sql"
+path = "compile_fail/format_sql.rs"
+required-features = ["compile-fail"]
