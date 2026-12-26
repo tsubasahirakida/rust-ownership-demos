@@ -41,12 +41,10 @@ fn main() {
     println!("{}", none.unwrap_or_default());
     // ok_or：None を Err にして Result に変える
     println!("{:?}", none.ok_or("在庫がありません"));
-    println!("{} {}", some.is_some(), some.is_none());
 
     let ok = non_zero(8); // Ok(8)
     let err = non_zero(0); // Err("0です")
 
-    println!("{} {}", ok.is_ok(), ok.is_err());
     // map_err：Err の中身だけを変換する
     println!("{:?}", non_zero(0).map_err(|e| format!("読み込み: {e}")));
     // ok：Result を Option にする。エラーの中身は捨てる
