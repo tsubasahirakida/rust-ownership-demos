@@ -49,6 +49,15 @@ fn main() {
     println!("{} {}", add(), add());
     println!("外の total = {total}");
 
+    // move を外すと、可変参照で捕まえる
+    let mut total = 0;
+    let mut add = || {
+        total += 1;
+        total
+    };
+    println!("{} {}", add(), add());
+    println!("外の total = {total}");
+
     // クロージャは1つずつ別の型。1つの Vec に入れるなら Box<dyn Fn>
     let steps: Vec<Box<dyn Fn(u32) -> u32>> = vec![Box::new(|n| n + 1), Box::new(|n| n * 10)];
     let result = steps.iter().fold(1, |acc, step| step(acc));

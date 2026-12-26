@@ -1,5 +1,3 @@
-use std::mem::size_of;
-
 trait Shape {
     fn area(&self) -> f64;
 }
