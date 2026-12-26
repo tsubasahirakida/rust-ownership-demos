@@ -15,6 +15,9 @@ fn main() {
     println!("{:?}", text.get(4..5));
     println!("{:?}", text.chars().nth(4));
 
+    // 5バイト以内で、文字の境界まで戻して切り詰める
+    println!("{}", &text[..text.floor_char_boundary(5)]);
+
     // 絵文字は複数の char の組み合わせになることがある
     let family = "👨‍👩‍👧";
     println!(

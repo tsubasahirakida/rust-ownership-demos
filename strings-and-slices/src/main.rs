@@ -1,5 +1,3 @@
-use std::mem::size_of;
-
 // 引数を &str にすると、String も文字列リテラルも受けられる
 fn greet(name: &str) {
     println!("こんにちは、{name}さん");

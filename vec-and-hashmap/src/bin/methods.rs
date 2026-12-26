@@ -1,7 +1,9 @@
 fn main() {
     let mut v = vec![3, 1, 4];
     v.push(1);
-    println!("{v:?} pop={:?}", v.pop());
+    println!("push {v:?}");
+    let last = v.pop();
+    println!("pop {last:?} {v:?}");
     println!("{v:?} len={} empty={}", v.len(), v.is_empty());
 
     v.insert(0, 5);

@@ -6,7 +6,7 @@ fn main() {
 
     for i in 1..=100 {
         numbers.push(i);
-        // 容量が変わった（再確保した）ときだけ表示する
+        // 容量が変わった（確保した・確保し直した）ときだけ表示する
         if numbers.capacity() != capacity {
             let moved = numbers.as_ptr() != address;
             capacity = numbers.capacity();
