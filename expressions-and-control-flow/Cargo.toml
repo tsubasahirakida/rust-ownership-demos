@@ -1,0 +1,8 @@
+[package]
+name = "expressions-and-control-flow"
+version = "0.1.0"
+edition = "2024"
+# src/bin/ にもプログラムがあるので、--bin を付けない `cargo run` で動かすものを指定する
+default-run = "expressions-and-control-flow"
+
+[dependencies]
