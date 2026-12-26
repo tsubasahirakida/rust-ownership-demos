@@ -7,7 +7,7 @@ int main(void) {
     if (name == NULL) {
         return 1;
     }
-    strcpy(name, "hello");
+    strcpy(name, "hello");  // 5文字と終端の 0 で6バイトを写す
     char *alias = name;      // 写るのはアドレスだけ
     free(name);
     fprintf(stderr, "1回目の free の後\n");

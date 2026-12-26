@@ -7,7 +7,7 @@ int main(void) {
     if (name == NULL) {
         return 1;
     }
-    strcpy(name, "hello");
+    strcpy(name, "hello");  // 5文字と終端の 0 で6バイトを写す
     char *view = name;        // 同じ場所を指すポインタ
     free(name);               // 解放する
 
